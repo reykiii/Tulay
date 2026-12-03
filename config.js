@@ -1,1 +1,4 @@
-window.TULAY_CONFIG = { url: 'YOUR_SUPABASE_URL', key: 'YOUR_SUPABASE_PUBLISHABLE_KEY' };
+window.TULAY_CONFIG = {
+  url: 'https://tbzfuiwgekdekdvwazuj.supabase.co',
+  key: 'sb_publishable_cQKfY0M_x5Roycpot1mZbQ_sSoZ30qt'
+};
